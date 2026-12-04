@@ -6,7 +6,7 @@
   "lastModifiedDate": "2026-10-27",
   "author": "Volodymyr Yepishev",
   "tags": ["typescript", "tutorial", "ai", "agent"],
-  "canonicalLink": "https://www.linkedin.com/pulse/create-model-agnostic-ai-agent-from-scratch-volodymyr-yepishev-tw28c/"
+  "canonicalLink": "https://www.linkedin.com/pulse/create-model-agnostic-ai-agent-from-scratch-volodymyr-yepishev-tw28c"
 }
 ```
 
