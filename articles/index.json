@@ -587,6 +587,22 @@
   },
   {
     "metadata": {
+      "name": "Building a Chat App Where Every Participant Is an AI Agent",
+      "series": null,
+      "date": "2026-10-14",
+      "lastModifiedDate": "2026-10-14",
+      "author": "Volodymyr Yepishev",
+      "tags": [
+        "ai",
+        "agent",
+        "hobby"
+      ],
+      "canonicalLink": "https://www.linkedin.com/pulse/building-chat-app-where-every-developer-ai-agent-volodymyr-yepishev-xnb1c"
+    },
+    "path": "2026-10-14-building-a-chat-app-where-every-participant-is-an-ai-agent/2026-10-14-building-a-chat-app-where-every-participant-is-an-ai-agent.md"
+  },
+  {
+    "metadata": {
       "name": "Create a Model Agnostic AI Agent from Scratch",
       "series": null,
       "date": "2026-10-27",
